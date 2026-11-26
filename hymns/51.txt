@@ -7,10 +7,11 @@ Si fiera tormenta me espanta
 No podría esconder su faz.
 
 {comment: CORO}
-La gracia de Dios bastará;
+La gracia de Dios me bastará;
 Su ayuda jamás me faltará,
 Consolado por su amor
-Que echa fuera mi temor, Confiaré yo en mi Señor.
+Que echa fuera mi temor,
+Confiaré yo en mi Señor.
 
 {comment: 2}
 Mi cáliz nunca es tan amargo,
@@ -21,5 +22,5 @@ No se aparta Dios de mí.
 {comment: 3}
 La luz de su rostro me alumbra
 En el tiempo de aflicción;
-Y Mi alma gozosa vislumbre
+Y mi alma gozosa vislumbra
 El palacio de mi Dios.

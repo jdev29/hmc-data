@@ -10,7 +10,6 @@ Trae aquellos que han dormido;
 Ni uno solo se ha perdido,
 Si vendrá. ¡Oh, sí vendrá!
 
-{comment: CORO}
 {comment: 2}
 El que en dura cruz muriendo,
 Dio su alma bendiciendo,
